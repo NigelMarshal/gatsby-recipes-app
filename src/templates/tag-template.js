@@ -22,7 +22,7 @@ const TagTemplate = ({ data, pageContext }) => {
 export const query = graphql`
   query GetRecipeByTag($tag: String) {
     allContentfulRecipe(
-      sort: { order: ASC, fields: title }
+      sort: { title: ASC }
       filter: { content: { tags: { eq: $tag } } }
     ) {
       nodes {
@@ -31,7 +31,7 @@ export const query = graphql`
         prepTime
         cookTime
         image {
-          gatsbyImageData(layout: CONSTRAINED, placeholder: TRACED_SVG)
+          gatsbyImageData(layout: CONSTRAINED, placeholder: DOMINANT_COLOR)
         }
       }
     }

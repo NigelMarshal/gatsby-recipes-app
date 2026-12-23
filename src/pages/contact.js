@@ -56,7 +56,7 @@ const Contact = ({ data }) => {
 export const query = graphql`
   {
     allContentfulRecipe(
-      sort: { fields: title, order: ASC }
+      sort: { title: ASC }
       filter: { featured: { eq: true } }
     ) {
       nodes {
