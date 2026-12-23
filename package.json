@@ -14,7 +14,7 @@
     "test": "echo \"Write tests! -> https://gatsby.dev/unit-testing\" && exit 1"
   },
   "dependencies": {
-    "babel-plugin-styled-components": "^1.13.3",
+    "babel-plugin-styled-components": "^2.4.0",
     "gatsby": "^5.16.2",
     "gatsby-plugin-image": "^3.16.1",
     "gatsby-plugin-react-helmet": "^6.16.1",
@@ -29,7 +29,7 @@
     "react-helmet": "^6.1.0",
     "react-icons": "^5.7.0",
     "slugify": "^1.6.9",
-    "styled-components": "^5.3.11"
+    "styled-components": "^6.7.0"
   },
   "devDependencies": {
     "prettier": "^2.8.8"
