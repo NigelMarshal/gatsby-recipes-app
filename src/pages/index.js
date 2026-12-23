@@ -14,7 +14,7 @@ export default function Home() {
             src="../assets/images/main.jpeg"
             alt="Baking Background"
             className="hero-img"
-            placeholder="tracedSVG"
+            placeholder="dominantColor"
             layout="fullWidth"
           ></StaticImage>
           <div className="hero-container">

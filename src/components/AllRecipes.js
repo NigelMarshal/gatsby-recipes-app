@@ -5,7 +5,7 @@ import { graphql, useStaticQuery } from "gatsby"
 
 const query = graphql`
   {
-    allContentfulRecipe(sort: { fields: title, order: ASC }) {
+    allContentfulRecipe(sort: { title: ASC }) {
       nodes {
         id
         title
@@ -15,7 +15,7 @@ const query = graphql`
           tags
         }
         image {
-          gatsbyImageData(layout: CONSTRAINED, placeholder: TRACED_SVG)
+          gatsbyImageData(layout: CONSTRAINED, placeholder: DOMINANT_COLOR)
         }
       }
     }

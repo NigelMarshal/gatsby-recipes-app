@@ -13,6 +13,24 @@
 
 This is a recipe SPA created using Gatsby and pulling in data from Contentful using GraphQL. Users can view recipes by tags or the dedicated recipe page which loops through the data from Contenful. Contact form is validated using Formspree. The site is full responsive with images optimized using the Gatsby image plugin and react-helmet is used for SEO visibility
 
+# How do I run it?
+
+You need Node 22 to 25 and an access token for the Content Delivery API of a Contentful space.
+
+Clone this repo, `cd` into the cloned folder and run `npm install`
+
+Put the token in two new files in that folder, `.env.development` (for `npm start`) and `.env.production` (for `npm run build`). Git ignores both:
+
+```
+CONTENTFUL_API_KEY=your-token
+```
+
+For your own space, change the `spaceId` in `gatsby-config.js` too. It needs a `Recipe` content type with `title`, `description` (long text), `image`, `prepTime`, `cookTime`, `servings`, `featured` and `content` (JSON with the lists `tags`, `ingredients`, `instructions` and `tools`).
+
+Run `npm start` for the dev server at http://localhost:8000
+
+Run `npm run build` and then `npm run serve` for the built site at http://localhost:9000
+
 
 
 

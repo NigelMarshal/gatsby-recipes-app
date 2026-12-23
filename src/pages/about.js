@@ -29,7 +29,7 @@ const About = ({
             src="../assets/images/about.jpeg"
             alt="Salt Bae"
             className="about-img"
-            placeholder="tracedSVG"
+            placeholder="dominantColor"
           />
         </section>
         <section className="featured-recipes">
@@ -44,7 +44,7 @@ const About = ({
 export const query = graphql`
   {
     allContentfulRecipe(
-      sort: { fields: title, order: ASC }
+      sort: { title: ASC }
       filter: { featured: { eq: true } }
     ) {
       nodes {
