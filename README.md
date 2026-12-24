@@ -13,8 +13,6 @@
 
 This is a recipe SPA created using Gatsby and pulling in data from Contentful using GraphQL. Users can view recipes by tags or the dedicated recipe page which loops through the data from Contenful. The browser checks that the contact form is complete and has a valid email address, and Formspree receives the message. The site is full responsive with images optimized using the Gatsby image plugin and react-helmet is used for SEO visibility
 
-Live demo: https://nm-gatsby-recipes.netlify.app
-
 # How do I run it?
 
 You need Node 22 to 25 and an access token for the Content Delivery API of a Contentful space.
