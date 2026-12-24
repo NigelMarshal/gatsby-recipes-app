@@ -466,6 +466,9 @@ form > *:last-child {
 .page-footer a {
   color: var(--primary-300);
 }
+.page-footer a {
+  text-decoration: underline;
+}
 
 /*#########*/
 /* Error */
