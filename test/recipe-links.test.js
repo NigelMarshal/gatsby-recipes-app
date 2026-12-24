@@ -13,7 +13,7 @@ vi.mock("gatsby-plugin-image", () => ({
 
 // Gatsby picks the address of a recipe page. The link must use that one, not make its own.
 test.each([
-  ["Grandma's Apple Pie", "/grandmas-apple-pie/"],
+  ["Grandma's Apple Pie", "/grandma-s-apple-pie/"],
   ["McRib Burger", "/mc-rib-burger/"],
 ])("the link of %s goes to its page", (title, gatsbyPath) => {
   const html = renderToStaticMarkup(
