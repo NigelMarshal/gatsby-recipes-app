@@ -31,7 +31,7 @@ For your own space, change the `spaceId` in `gatsby-config.js` too. It needs a `
 
 Run `npm start` for the dev server at http://localhost:8000
 
-Run `npm test` for the tests (Node 22.12 or newer, or 24). They need no token.
+Run `npm test` for the tests (Node 22.12+ or 24). They need no token.
 
 Run `npm run build` and then `npm run serve` for the built site at http://localhost:9000
 
