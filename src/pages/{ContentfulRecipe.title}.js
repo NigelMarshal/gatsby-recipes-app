@@ -49,17 +49,19 @@ const RecipeTemplate = ({ data }) => {
                   <p>{servings}</p>
                 </article>
               </div>
-              <p className="recipe-tags">
-                Tags:
-                {tags.map((tag, index) => {
-                  const slug = slugify(tag, { lower: true })
-                  return (
-                    <Link to={`/tags/${slug}`} key={index}>
-                      {tag}
-                    </Link>
-                  )
-                })}
-              </p>
+              {tags?.length > 0 && (
+                <p className="recipe-tags">
+                  Tags:
+                  {tags.map((tag, index) => {
+                    const slug = slugify(tag, { lower: true })
+                    return (
+                      <Link to={`/tags/${slug}`} key={index}>
+                        {tag}
+                      </Link>
+                    )
+                  })}
+                </p>
+              )}
             </article>
           </section>
           <section className="recipe-content">
