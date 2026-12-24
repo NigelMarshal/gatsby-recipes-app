@@ -19,7 +19,7 @@ test.each([
   const html = renderToStaticMarkup(
     React.createElement(RecipesList, {
       recipes: [{ id: "1", title, gatsbyPath, prepTime: 5, cookTime: 10 }],
-    })
+    }),
   )
   expect(html).toContain(`href="${gatsbyPath}"`)
 })

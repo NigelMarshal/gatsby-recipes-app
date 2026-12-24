@@ -41,7 +41,7 @@ test("the build stops with the error Contentful gave", async () => {
     createPages({
       graphql: async () => ({ errors: [error] }),
       actions: { createPage: vi.fn() },
-    })
+    }),
   ).rejects.toThrow("Cannot query field tags")
 })
 
@@ -56,10 +56,15 @@ test("the recipe page leaves out the tags line", () => {
   const contentfulRecipe = {
     title: "Plain Toast",
     description: { description: "Bread, but warm" },
-    content: { tags: null, ingredients: ["bread"], instructions: [], tools: [] },
+    content: {
+      tags: null,
+      ingredients: ["bread"],
+      instructions: [],
+      tools: [],
+    },
   }
   const html = renderToStaticMarkup(
-    React.createElement(RecipePage, { data: { contentfulRecipe } })
+    React.createElement(RecipePage, { data: { contentfulRecipe } }),
   )
   expect(html).toContain("Plain Toast")
   expect(html).not.toContain("Tags:")
