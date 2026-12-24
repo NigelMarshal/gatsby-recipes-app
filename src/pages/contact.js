@@ -62,6 +62,7 @@ export const query = graphql`
       nodes {
         id
         title
+        gatsbyPath(filePath: "/{ContentfulRecipe.title}")
         cookTime
         prepTime
         image {
