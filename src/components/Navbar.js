@@ -9,10 +9,12 @@ const Navbar = () => {
       <div className="nav-center">
         <div className="nav-header">
           <Link to="/">
-            <img src={logo} alt="simply recipes" />
+            <img src={logo} alt="Recipes home" />
           </Link>
           <button
             className="nav-btn"
+            aria-label="Menu"
+            aria-expanded={showHamburger}
             onClick={() => setShowHamburger(!showHamburger)}
           >
             <FiAlignJustify />

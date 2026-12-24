@@ -10,7 +10,7 @@ const TagTemplate = ({ data, pageContext }) => {
     <Layout>
       <SEO title={pageContext.tag} />
       <main className="page">
-        <h2>{pageContext.tag}</h2>
+        <h1 className="h2">{pageContext.tag}</h1>
         <div className="tag-recipes">
           <RecipesList recipes={recipes} />
         </div>
@@ -27,6 +27,7 @@ export const query = graphql`
     ) {
       nodes {
         title
+        gatsbyPath(filePath: "/{ContentfulRecipe.title}")
         id
         prepTime
         cookTime

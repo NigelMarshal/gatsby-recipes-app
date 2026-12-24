@@ -10,6 +10,7 @@ const Tags = ({ data }) => {
     <Layout>
       <SEO title="tags" />
       <main className="page">
+        <h1 className="visually-hidden">Tags</h1>
         <section className="tags-page">
           {newTags.map((tag, index) => {
             const [text, value] = tag
@@ -17,7 +18,9 @@ const Tags = ({ data }) => {
             return (
               <Link to={`/tags/${slug}`} key={index} className="tag">
                 <h5>{text}</h5>
-                <p>{value} recipe</p>
+                <p>
+                  {value} {value === 1 ? "recipe" : "recipes"}
+                </p>
               </Link>
             )
           })}

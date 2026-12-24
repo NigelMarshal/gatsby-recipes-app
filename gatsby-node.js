@@ -15,8 +15,10 @@ exports.createPages = async ({ graphql, actions }) => {
     }
   `)
 
+  if (result.errors) throw result.errors[0]
+
   result.data.allContentfulRecipe.nodes.forEach(recipe => {
-    recipe.content.tags.forEach(tag => {
+    recipe.content.tags?.forEach(tag => {
       const tagSlug = slugify(tag, { lower: true })
       createPage({
         path: `/tags/${tagSlug}`,

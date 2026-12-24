@@ -30,7 +30,7 @@ const RecipeTemplate = ({ data }) => {
               className="about-img"
             />
             <article className="recipe-info">
-              <h2>{title}</h2>
+              <h1 className="h2">{title}</h1>
               <p>{description}</p>
               <div className="recipe-icons">
                 <article>
@@ -49,17 +49,19 @@ const RecipeTemplate = ({ data }) => {
                   <p>{servings}</p>
                 </article>
               </div>
-              <p className="recipe-tags">
-                Tags:
-                {tags.map((tag, index) => {
-                  const slug = slugify(tag, { lower: true })
-                  return (
-                    <Link to={`/tags/${slug}`} key={index}>
-                      {tag}
-                    </Link>
-                  )
-                })}
-              </p>
+              {tags?.length > 0 && (
+                <p className="recipe-tags">
+                  Tags:
+                  {tags.map((tag, index) => {
+                    const slug = slugify(tag, { lower: true })
+                    return (
+                      <Link to={`/tags/${slug}`} key={index}>
+                        {tag}
+                      </Link>
+                    )
+                  })}
+                </p>
+              )}
             </article>
           </section>
           <section className="recipe-content">

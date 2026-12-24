@@ -11,7 +11,7 @@ const Contact = ({ data }) => {
       <main className="page">
         <section className="contact-page">
           <article className="contact-info">
-            <h3>Get in touch</h3>
+            <h1 className="h3">Get in touch</h1>
             <p>
               Lorem ipsum dolor sit amet, consectetur adipisicing elit.
               Distinctio ea voluptatum vero eveniet tempore consequatur
@@ -28,15 +28,15 @@ const Contact = ({ data }) => {
             >
               <div className="form-row">
                 <label htmlFor="name">Your Name</label>
-                <input type="text" name="name" id="name" />
+                <input type="text" name="name" id="name" required />
               </div>
               <div className="form-row">
                 <label htmlFor="email">Your email</label>
-                <input type="text" name="email" id="email" />
+                <input type="email" name="email" id="email" required />
               </div>
               <div className="form-row">
                 <label htmlFor="message">message</label>
-                <textarea name="message" id="message"></textarea>
+                <textarea name="message" id="message" required></textarea>
               </div>
               <button type="submit" className="btn block">
                 Submit
@@ -62,6 +62,7 @@ export const query = graphql`
       nodes {
         id
         title
+        gatsbyPath(filePath: "/{ContentfulRecipe.title}")
         cookTime
         prepTime
         image {
