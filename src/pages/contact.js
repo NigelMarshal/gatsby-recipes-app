@@ -11,7 +11,7 @@ const Contact = ({ data }) => {
       <main className="page">
         <section className="contact-page">
           <article className="contact-info">
-            <h3>Get in touch</h3>
+            <h1 className="h3">Get in touch</h1>
             <p>
               Lorem ipsum dolor sit amet, consectetur adipisicing elit.
               Distinctio ea voluptatum vero eveniet tempore consequatur

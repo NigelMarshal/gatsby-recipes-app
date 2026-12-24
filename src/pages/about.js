@@ -15,7 +15,7 @@ const About = ({
       <main className="page">
         <section className="about-page">
           <article>
-            <h2>Lorem, ipsum.</h2>
+            <h1 className="h2">Lorem, ipsum.</h1>
             <p>Lorem ipsum dolor sit amet.</p>
             <p>
               Lorem ipsum dolor sit amet consectetur adipisicing elit. Quaerat,

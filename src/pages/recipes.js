@@ -7,6 +7,7 @@ const Recipes = () => {
     <Layout>
       <SEO title="Recipes" />
       <main className="page">
+        <h1 className="visually-hidden">Recipes</h1>
         <AllRecipes />
       </main>
     </Layout>

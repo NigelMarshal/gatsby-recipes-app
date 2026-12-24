@@ -30,7 +30,7 @@ const RecipeTemplate = ({ data }) => {
               className="about-img"
             />
             <article className="recipe-info">
-              <h2>{title}</h2>
+              <h1 className="h2">{title}</h1>
               <p>{description}</p>
               <div className="recipe-icons">
                 <article>

@@ -13,6 +13,8 @@ const Navbar = () => {
           </Link>
           <button
             className="nav-btn"
+            aria-label="Menu"
+            aria-expanded={showHamburger}
             onClick={() => setShowHamburger(!showHamburger)}
           >
             <FiAlignJustify />
